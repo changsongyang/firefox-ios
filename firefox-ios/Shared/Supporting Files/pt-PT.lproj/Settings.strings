@@ -23,7 +23,7 @@
 "Addresses.Settings.UseSavedAddressFromKeyboard.v124" = "Utilizar endereço guardado";
 
 /* Accessibility label for the add button in autofill settings screen. Pressing this button presents a modal that allows users to add a card by entering the credit card information. */
-"CreditCard.Settings.AddCard.AccessibilityLabel.v121" = "Adicionar Cartão";
+"CreditCard.Settings.AddCard.AccessibilityLabel.v121" = "Adicionar cartão";
 
 /* Description label for when there are no credit cards shown in credit card list in autofill settings screen. */
 "CreditCard.Settings.EmptyListDescription.v112" = "Guarde, com segurança, as informações do seu cartão para finalizar a sua próxima compra mais rapidamente.";
@@ -184,6 +184,9 @@
 /* In the settings menu, this label indicates that there is an option of customizing the Autoplay behaviour. */
 "Settings.Autoplay.SettingsTitle.v137" = "Reprodução automática";
 
+/* VoiceOver custom action name for a settings row's Learn More link. */
+"Settings.BoolSetting.LearnMoreAction.v157" = "Saber Mais";
+
 /* Description text for the Ad Blocker toggle in the Browsing settings page, explaining its purpose and a tip for troubleshooting broken sites. */
 "Settings.Browsing.AdBlocker.Description.v155" = "Reduz anúncios e rastreadores relacionados com anúncios. Se um site parecer com problemas, tente desativar esta opção.";
 
@@ -263,7 +266,7 @@
 "Settings.Notifications.TurnOnNotificationsTitle.v112" = "Ativar as notificações";
 
 /* Show Firefox Browser Privacy Notice page from the Privacy section in the settings. See https://www.mozilla.org/privacy/firefox/ */
-"Settings.PrivacyNotice.Title.v137" = "Informação de privacidade.";
+"Settings.PrivacyNotice.Title.v137" = "Informação de privacidade";
 
 /* Title for a link that explains what Mozilla means by Rollouts */
 "Settings.Rollouts.Link.v148" = "Saber mais";
