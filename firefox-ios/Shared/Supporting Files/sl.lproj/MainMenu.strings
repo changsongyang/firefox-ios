@@ -65,7 +65,7 @@
 "MainMenu.DesktopSiteOn.Title.v142" = "Vključeno";
 
 /* On the main menu, at the top, subtitle for the banner which suggest user can set Firefox as default browser. */
-"MainMenu.HeaderBanner.Subtitle.v142" = "Vzame vam sekundo. Kadarkoli lahko spremenite.";
+"MainMenu.HeaderBanner.Subtitle.v142" = "Vzame le nekaj sekund. Kadarkoli lahko spremenite.";
 
 /* On the main menu, at the top, title for the banner which suggest user can set Firefox as default browser. %@ is the app name */
 "MainMenu.HeaderBanner.Title.v142" = "Nastavite %@ za privzeti brskalnik";
